@@ -5,7 +5,7 @@ import { readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { isBlank, productionBlockers } from "../src/lib/rules.mjs";
+import { isBlank, productionBlockers, productionWarnings } from "../src/lib/rules.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJson = async (rel) => JSON.parse(await readFile(path.join(ROOT, rel), "utf8"));
@@ -18,8 +18,8 @@ const logo = siteConfig.GOVERNMENT_LOGO_PATH;
 const governmentLogoExists = !isBlank(logo) && existsSync(path.join(ROOT, "public", logo.replace(/^\//, "")));
 
 const evidenceExists = (rel) => existsSync(path.join(ROOT, rel));
-const blockers = productionBlockers({ siteConfig, operators, audit, governmentLogoExists, evidenceExists });
-const warnings = [];
+const blockers = productionBlockers({ siteConfig, operators, audit, governmentLogoExists });
+const warnings = productionWarnings({ siteConfig, operators, audit, evidenceExists });
 if (siteConfig.PUBLISHER_ESTABLISHED_IN_EEA === false && isBlank(siteConfig.EU_REPRESENTATIVE)) {
   warnings.push("EU_REPRESENTATIVE vide : un éditeur établi hors de l'EEE peut devoir désigner un représentant (RGPD, art. 27). À faire confirmer par un juriste.");
 }

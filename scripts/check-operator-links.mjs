@@ -466,6 +466,7 @@ async function main() {
     });
     row.status = g.status;
     row.statusReason = g.reason;
+    row.browserCheckFailed = g.browserCheckFailed === true;
     results.push(row);
     console.log(`${row.automatedStatus} / ${row.status} [${r.httpStatus ?? r.error}] ${r.flags.join(",")}`);
     await sleep(400);

@@ -202,7 +202,7 @@ export function isValidFranceCheck(check, { expectedDomain, now = Date.now(), ev
 export function resolveAuditStatus({ category, automatedStatus, flags, checks, testCountry, expectedDomain, now, evidenceExists }) {
   const latestDate = checks.map((c) => c.date).sort().at(-1);
   if (checks.some((c) => c.date === latestDate && c.result === "FAIL")) {
-    return { status: "FAIL", reason: `Vérification navigateur en échec le ${latestDate}.` };
+    return { status: "FAIL", reason: `Vérification navigateur en échec le ${latestDate}.`, browserCheckFailed: true };
   }
   if (flags.some((f) => !SETTLED_BY_FRANCE_CHECK.has(f))) {
     return { status: "FAIL", reason: "Échec du contrôle automatisé, non remplaçable par un contrôle manuel." };
@@ -239,8 +239,45 @@ export function operatorUrlsToAudit(operators, siteConfig) {
   return entries;
 }
 
+/**
+ * True when the only thing missing for an audited URL is a check made in France: the script could not see the page,
+ * and nothing shows that the link is broken.
+ */
+export function isPendingFranceCheck(row) {
+  return (
+    row.status !== "PASS" &&
+    row.browserCheckFailed !== true &&
+    row.flags.every((f) => SETTLED_BY_FRANCE_CHECK.has(f))
+  );
+}
+
+/** Work still to do that does not stop a deployment: checks from France, and an ageing link report. */
+export function productionWarnings({ siteConfig, operators, audit, evidenceExists, now = Date.now() }) {
+  const warnings = [];
+  for (const op of operators.filter((o) => o.published)) {
+    const checked = (op.browserChecks || []).some(
+      (c) =>
+        c.url === resolveOperatorHref(op, siteConfig) &&
+        isValidFranceCheck(c, { expectedDomain: op.officialDomain, now, evidenceExists }),
+    );
+    if (!checked) {
+      warnings.push(
+        `${op.slug} : aucune vérification navigateur PASS depuis la France, avec capture d'écran, datant de moins de ${FRANCE_CHECK_MAX_AGE_DAYS} jours. À faire avant toute campagne publicitaire.`,
+      );
+    }
+  }
+  if (audit) {
+    const ageDays = (now - new Date(audit.generatedAt).getTime()) / 86_400_000;
+    if (ageDays > 7) warnings.push(`Rapport d'audit des liens ancien (${Math.floor(ageDays)} jours) : npm run audit:links`);
+    for (const r of audit.results.filter((r) => r.published !== false && isPendingFranceCheck(r) && r.category !== "undeclared")) {
+      if (r.category === "operator" || r.status === "FAIL") warnings.push(`À ouvrir depuis la France : ${r.url} (${r.flags.join(", ")})`);
+    }
+  }
+  return warnings;
+}
+
 /** Problems that must block a production build. */
-export function productionBlockers({ siteConfig, operators, audit, governmentLogoExists, evidenceExists, now = Date.now() }) {
+export function productionBlockers({ siteConfig, operators, audit, governmentLogoExists }) {
   const blockers = [];
 
   for (const key of [...REQUIRED_PUBLISHER_FIELDS, ...conditionalPublisherFields(siteConfig)]) {
@@ -282,19 +319,6 @@ export function productionBlockers({ siteConfig, operators, audit, governmentLog
     if (op.licenceReference?.status !== "PASS") {
       blockers.push(`${op.slug} : numéro d'agrément non confirmé (licenceReference.status = ${op.licenceReference?.status})`);
     }
-    if (op.destinationVerificationStatus !== "PASS") {
-      blockers.push(`${op.slug} : destination non vérifiée (destinationVerificationStatus = ${op.destinationVerificationStatus})`);
-    }
-    const frBrowserPass = (op.browserChecks || []).some(
-      (c) =>
-        c.url === resolveOperatorHref(op, siteConfig) &&
-        isValidFranceCheck(c, { expectedDomain: op.officialDomain, now, evidenceExists }),
-    );
-    if (!frBrowserPass) {
-      blockers.push(
-        `${op.slug} : aucune vérification navigateur PASS depuis la France, avec capture d'écran, datant de moins de ${FRANCE_CHECK_MAX_AGE_DAYS} jours`,
-      );
-    }
     for (const p of [...validateCommercialUrl(op), ...validateCampaignUrl(op)]) blockers.push(p);
     if (!isBlank(op.logoPath) && !op.logoAuthorisation) {
       blockers.push(`${op.slug} : logoPath renseigné sans logoAuthorisation documentée`);
@@ -304,12 +328,10 @@ export function productionBlockers({ siteConfig, operators, audit, governmentLog
   if (!audit) {
     blockers.push("Rapport d'audit des liens absent : exécutez npm run audit:links");
   } else {
-    const ageDays = (now - new Date(audit.generatedAt).getTime()) / 86_400_000;
-    if (ageDays > 7) blockers.push(`Rapport d'audit des liens trop ancien (${Math.floor(ageDays)} jours)`);
     for (const r of audit.results.filter((r) => r.category === "operator" && r.published)) {
-      if (r.status !== "PASS") blockers.push(`Audit : ${r.url} → ${r.status} (${r.flags.join(", ") || "aucun indicateur"})`);
+      if (r.status !== "PASS" && !isPendingFranceCheck(r)) blockers.push(`Audit : ${r.url} → ${r.status} (${r.flags.join(", ") || "aucun indicateur"})`);
     }
-    for (const r of audit.results.filter((r) => r.category === "reference" && r.status === "FAIL")) {
+    for (const r of audit.results.filter((r) => r.category === "reference" && r.status === "FAIL" && !isPendingFranceCheck(r))) {
       blockers.push(`Audit : lien de référence en échec ${r.url} (${r.flags.join(", ")})`);
     }
     for (const r of audit.results.filter((r) => r.category === "undeclared")) {

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   conditionalPublisherFields,
   isDeclaredCommercialRelationship,
+  isPendingFranceCheck,
   isValidFranceCheck,
   relationshipProblems,
   resolveAuditStatus,
@@ -75,6 +76,14 @@ test("a campaign link is the official page plus UTM parameters only, and is not 
     assert.ok(validateCampaignUrl(bad).length > 0, campaignUrl);
     assert.equal(resolveOperatorHref(bad, {}), op.officialUrl);
   }
+});
+
+test("a missing French check is pending, a broken link is not", () => {
+  assert.equal(isPendingFranceCheck({ status: "FAIL", flags: ["HTTP_403", "TEST_OUTSIDE_FRANCE"] }), true);
+  assert.equal(isPendingFranceCheck({ status: "PASS", flags: [] }), false);
+  assert.equal(isPendingFranceCheck({ status: "FAIL", flags: ["HTTP_404", "TEST_OUTSIDE_FRANCE"] }), false);
+  assert.equal(isPendingFranceCheck({ status: "FAIL", flags: ["UNEXPECTED_FINAL_DOMAIN"] }), false);
+  assert.equal(isPendingFranceCheck({ status: "FAIL", flags: ["TEST_OUTSIDE_FRANCE"], browserCheckFailed: true }), false);
 });
 
 test("legal notice fields depend on the publisher type", () => {

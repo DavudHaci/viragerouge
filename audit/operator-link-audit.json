@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:14:12.735Z",
+  "generatedAt": "2026-12-21T12:01:30.796Z",
   "testCountry": "AZ",
   "userAgent": "Mozilla/5.0 (compatible; OperatorLinkAudit/1.0; editorial destination check; Node.js)",
   "htmlPagesScanned": 14,
@@ -7,7 +7,7 @@
   "results": [
     {
       "url": "https://www.betclic.fr/",
-      "requestDate": "2026-12-21T09:13:57.068Z",
+      "requestDate": "2026-12-21T12:01:11.667Z",
       "httpStatus": 403,
       "redirectChain": [
         {
@@ -48,11 +48,12 @@
       "rels": [],
       "automatedStatus": "FAIL",
       "status": "FAIL",
-      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise."
+      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.betclic.fr/?utm_source=fr_guide_editorial&utm_medium=referral&utm_campaign=betclic_fr_selection_sportive_261221&utm_content=fiche_plateforme_01&utm_id=BCFR_5862917430&utm_term=paris_sportifs",
-      "requestDate": "2026-12-21T09:13:57.903Z",
+      "requestDate": "2026-12-21T12:01:12.600Z",
       "httpStatus": 403,
       "redirectChain": [
         {
@@ -94,15 +95,16 @@
         "/operateurs/betclic/"
       ],
       "rels": [
-        "noopener noreferrer"
+        "sponsored noopener noreferrer"
       ],
       "automatedStatus": "FAIL",
       "status": "FAIL",
-      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise."
+      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.bwin.fr/fr/sports",
-      "requestDate": "2026-12-21T09:13:58.442Z",
+      "requestDate": "2026-12-21T12:01:13.156Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -143,11 +145,12 @@
       "rels": [],
       "automatedStatus": "MANUAL REVIEW REQUIRED",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.bwin.fr/fr/sports?utm_source=fr_comparatif_digital&utm_medium=referral&utm_campaign=bwin_fr_reference_operateurs_261221&utm_content=profil_sportif_02&utm_id=BWFR_7941836250&utm_term=paris_sportifs",
-      "requestDate": "2026-12-21T09:13:59.022Z",
+      "requestDate": "2026-12-21T12:01:14.500Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -189,15 +192,16 @@
         "/operateurs/bwin/"
       ],
       "rels": [
-        "noopener noreferrer"
+        "sponsored noopener noreferrer"
       ],
       "automatedStatus": "MANUAL REVIEW REQUIRED",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.winamax.fr/paris-sportifs",
-      "requestDate": "2026-12-21T09:13:59.571Z",
+      "requestDate": "2026-12-21T12:01:15.066Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -237,11 +241,12 @@
       "rels": [],
       "automatedStatus": "MANUAL REVIEW REQUIRED",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.winamax.fr/paris-sportifs?utm_source=fr_annuaire_sport&utm_medium=referral&utm_campaign=winamax_fr_guide_plateformes_261221&utm_content=fiche_editoriale_03&utm_id=WMFR_3617582940&utm_term=paris_sportifs",
-      "requestDate": "2026-12-21T09:14:00.538Z",
+      "requestDate": "2026-12-21T12:01:16.134Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -282,15 +287,16 @@
         "/operateurs/winamax/"
       ],
       "rels": [
-        "noopener noreferrer"
+        "sponsored noopener noreferrer"
       ],
       "automatedStatus": "MANUAL REVIEW REQUIRED",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.betclic.fr/termsandconditions",
-      "requestDate": "2026-12-21T09:14:04.755Z",
+      "requestDate": "2026-12-21T12:01:21.805Z",
       "httpStatus": 403,
       "redirectChain": [
         {
@@ -335,11 +341,12 @@
       ],
       "automatedStatus": "FAIL",
       "status": "FAIL",
-      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise."
+      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://help.bwin.fr/fr/general-information/legal-matters/general-terms-and-conditions",
-      "requestDate": "2026-12-21T09:14:07.108Z",
+      "requestDate": "2026-12-21T12:01:24.626Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -363,7 +370,7 @@
         }
       ],
       "contentType": "text/html; charset=utf-8",
-      "contentLength": 129161,
+      "contentLength": 129163,
       "pageTitle": "Aide - Informations Générales - RÈGLEMENT",
       "visibleTextLength": 84686,
       "responseAvailable": true,
@@ -383,11 +390,12 @@
       ],
       "automatedStatus": "MANUAL REVIEW REQUIRED",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.winamax.fr/conditions-generales",
-      "requestDate": "2026-12-21T09:14:09.511Z",
+      "requestDate": "2026-12-21T12:01:27.603Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -431,11 +439,12 @@
       ],
       "automatedStatus": "MANUAL REVIEW REQUIRED",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.pmu.fr/sport/",
-      "requestDate": "2026-12-21T09:14:01.196Z",
+      "requestDate": "2026-12-21T12:01:16.850Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -476,11 +485,12 @@
       "rels": [],
       "automatedStatus": "MANUAL REVIEW REQUIRED",
       "status": "FAIL",
-      "statusReason": "Vérification navigateur en échec le 2026-12-10."
+      "statusReason": "Vérification navigateur en échec le 2026-12-10.",
+      "browserCheckFailed": true
     },
     {
       "url": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees",
-      "requestDate": "2026-12-21T09:14:01.991Z",
+      "requestDate": "2026-12-21T12:01:18.331Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -535,11 +545,12 @@
       ],
       "automatedStatus": "PASS",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.joueurs-info-service.fr/",
-      "requestDate": "2026-12-21T09:14:02.905Z",
+      "requestDate": "2026-12-21T12:01:19.224Z",
       "httpStatus": 403,
       "redirectChain": [
         {
@@ -596,11 +607,12 @@
       ],
       "automatedStatus": "FAIL",
       "status": "FAIL",
-      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise."
+      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://interdictiondejeux.anj.fr/",
-      "requestDate": "2026-12-21T09:14:03.764Z",
+      "requestDate": "2026-12-21T12:01:20.625Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -655,11 +667,12 @@
       ],
       "automatedStatus": "PASS",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-148_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Betclic.pdf",
-      "requestDate": "2026-12-21T09:14:05.401Z",
+      "requestDate": "2026-12-21T12:01:22.460Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -701,11 +714,12 @@
       ],
       "automatedStatus": "PASS",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-146_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_BES.pdf",
-      "requestDate": "2026-12-21T09:14:07.815Z",
+      "requestDate": "2026-12-21T12:01:25.445Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -747,11 +761,12 @@
       ],
       "automatedStatus": "PASS",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://anj.fr/sites/default/files/2024-04/D%C3%A9cision%202024-107_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Winamax.pdf",
-      "requestDate": "2026-12-21T09:14:10.834Z",
+      "requestDate": "2026-12-21T12:01:28.729Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -793,11 +808,12 @@
       ],
       "automatedStatus": "PASS",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     },
     {
       "url": "https://www.cnil.fr/",
-      "requestDate": "2026-12-21T09:14:11.761Z",
+      "requestDate": "2026-12-21T12:01:29.840Z",
       "httpStatus": 200,
       "redirectChain": [
         {
@@ -826,7 +842,7 @@
         }
       ],
       "contentType": "text/html; charset=UTF-8",
-      "contentLength": 85378,
+      "contentLength": 85369,
       "pageTitle": "Particulier | CNIL",
       "visibleTextLength": 5255,
       "responseAvailable": true,
@@ -844,7 +860,8 @@
       ],
       "automatedStatus": "PASS",
       "status": "MANUAL REVIEW REQUIRED",
-      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL.",
+      "browserCheckFailed": false
     }
   ]
 }

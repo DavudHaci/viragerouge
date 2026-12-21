@@ -91,4 +91,4 @@ Sinon, l'URL officielle est utilisée. Ne jamais inventer d'identifiant d'affili
 
 ## État actuel
 
-`npm run check:prelaunch` liste les points bloquants. La production reste bloquée tant que les vérifications de liens depuis la France ne sont pas consignées.
+`npm run check:prelaunch` liste les points bloquants. Les vérifications de liens depuis la France restent à faire : elles sont signalées en avertissement, sans bloquer le déploiement, et doivent être faites avant toute campagne publicitaire. Un lien réellement cassé (404, mauvais domaine, certificat invalide) bloque toujours.

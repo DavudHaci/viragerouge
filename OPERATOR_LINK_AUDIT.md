@@ -1,7 +1,7 @@
 # Audit des liens opérateurs
 
 <!-- AUTOMATED:START -->
-Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
+Généré le 2026-12-21T12:01:30.796Z par `scripts/check-operator-links.mjs`.
 
 - Pays de la connexion de test (détecté) : **AZ**
 - User-Agent : `Mozilla/5.0 (compatible; OperatorLinkAudit/1.0; editorial destination check; Node.js)`
@@ -34,7 +34,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://www.betclic.fr/
 
-- Date de la requête : 2026-12-21T09:13:57.068Z
+- Date de la requête : 2026-12-21T12:01:11.667Z
 - Domaine attendu : betclic.fr
 - Chaîne : 403 https://www.betclic.fr/
 - Hôte final : www.betclic.fr
@@ -45,7 +45,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://www.betclic.fr/?utm_source=fr_guide_editorial&utm_medium=referral&utm_campaign=betclic_fr_selection_sportive_261221&utm_content=fiche_plateforme_01&utm_id=BCFR_5862917430&utm_term=paris_sportifs
 
-- Date de la requête : 2026-12-21T09:13:57.903Z
+- Date de la requête : 2026-12-21T12:01:12.600Z
 - Domaine attendu : betclic.fr
 - Chaîne : 403 https://www.betclic.fr/?utm_source=fr_guide_editorial&utm_medium=referral&utm_campaign=betclic_fr_selection_sportive_261221&utm_content=fiche_plateforme_01&utm_id=BCFR_5862917430&utm_term=paris_sportifs
 - Hôte final : www.betclic.fr
@@ -53,12 +53,12 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 - Content-Type : text/html ; taille : 3537 octets ; texte visible : 109 caractères
 - Titre : Betclic - Error 403 Forbidden
 - Présent sur : /, /operateurs/betclic/
-- Attribut rel : "noopener noreferrer"
+- Attribut rel : "sponsored noopener noreferrer"
 - Statut global : Page inaccessible au script ; vérification navigateur depuis la France requise.
 
 #### https://www.bwin.fr/fr/sports
 
-- Date de la requête : 2026-12-21T09:13:58.442Z
+- Date de la requête : 2026-12-21T12:01:13.156Z
 - Domaine attendu : bwin.fr
 - Chaîne : 200 https://www.bwin.fr/fr/sports
 - Hôte final : www.bwin.fr
@@ -69,7 +69,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://www.bwin.fr/fr/sports?utm_source=fr_comparatif_digital&utm_medium=referral&utm_campaign=bwin_fr_reference_operateurs_261221&utm_content=profil_sportif_02&utm_id=BWFR_7941836250&utm_term=paris_sportifs
 
-- Date de la requête : 2026-12-21T09:13:59.022Z
+- Date de la requête : 2026-12-21T12:01:14.500Z
 - Domaine attendu : bwin.fr
 - Chaîne : 200 https://www.bwin.fr/fr/sports?utm_source=fr_comparatif_digital&utm_medium=referral&utm_campaign=bwin_fr_reference_operateurs_261221&utm_content=profil_sportif_02&utm_id=BWFR_7941836250&utm_term=paris_sportifs
 - Hôte final : www.bwin.fr
@@ -77,12 +77,12 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 - Content-Type : text/html; charset=utf-8 ; taille : 126366 octets ; texte visible : 4 caractères
 - Titre : bwin
 - Présent sur : /, /operateurs/bwin/
-- Attribut rel : "noopener noreferrer"
+- Attribut rel : "sponsored noopener noreferrer"
 - Statut global : Aucune vérification navigateur PASS récente depuis la France pour cette URL.
 
 #### https://www.winamax.fr/paris-sportifs
 
-- Date de la requête : 2026-12-21T09:13:59.571Z
+- Date de la requête : 2026-12-21T12:01:15.066Z
 - Domaine attendu : winamax.fr
 - Chaîne : 200 https://www.winamax.fr/paris-sportifs
 - Hôte final : www.winamax.fr
@@ -93,7 +93,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://www.winamax.fr/paris-sportifs?utm_source=fr_annuaire_sport&utm_medium=referral&utm_campaign=winamax_fr_guide_plateformes_261221&utm_content=fiche_editoriale_03&utm_id=WMFR_3617582940&utm_term=paris_sportifs
 
-- Date de la requête : 2026-12-21T09:14:00.538Z
+- Date de la requête : 2026-12-21T12:01:16.134Z
 - Domaine attendu : winamax.fr
 - Chaîne : 200 https://www.winamax.fr/paris-sportifs?utm_source=fr_annuaire_sport&utm_medium=referral&utm_campaign=winamax_fr_guide_plateformes_261221&utm_content=fiche_editoriale_03&utm_id=WMFR_3617582940&utm_term=paris_sportifs
 - Hôte final : www.winamax.fr
@@ -101,12 +101,12 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 - Content-Type : text/html; charset=utf-8 ; taille : 31263 octets ; texte visible : 1992 caractères
 - Titre : Paris sportifs | Winamax paris sportifs | Paris en ligne
 - Présent sur : /, /operateurs/winamax/
-- Attribut rel : "noopener noreferrer"
+- Attribut rel : "sponsored noopener noreferrer"
 - Statut global : Aucune vérification navigateur PASS récente depuis la France pour cette URL.
 
 #### https://www.betclic.fr/termsandconditions
 
-- Date de la requête : 2026-12-21T09:14:04.755Z
+- Date de la requête : 2026-12-21T12:01:21.805Z
 - Domaine attendu : betclic.fr
 - Chaîne : 403 https://www.betclic.fr/termsandconditions
 - Hôte final : www.betclic.fr
@@ -119,12 +119,12 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://help.bwin.fr/fr/general-information/legal-matters/general-terms-and-conditions
 
-- Date de la requête : 2026-12-21T09:14:07.108Z
+- Date de la requête : 2026-12-21T12:01:24.626Z
 - Domaine attendu : bwin.fr
 - Chaîne : 200 https://help.bwin.fr/fr/general-information/legal-matters/general-terms-and-conditions
 - Hôte final : help.bwin.fr
 - TLS help.bwin.fr : valide, TLSv1.3, émetteur DigiCert Inc, expire Feb  9 23:59:59 2027 GMT
-- Content-Type : text/html; charset=utf-8 ; taille : 129161 octets ; texte visible : 84686 caractères
+- Content-Type : text/html; charset=utf-8 ; taille : 129163 octets ; texte visible : 84686 caractères
 - Titre : Aide - Informations Générales - RÈGLEMENT
 - Présent sur : /operateurs/bwin/
 - Attribut rel : "noopener noreferrer"
@@ -132,7 +132,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://www.winamax.fr/conditions-generales
 
-- Date de la requête : 2026-12-21T09:14:09.511Z
+- Date de la requête : 2026-12-21T12:01:27.603Z
 - Domaine attendu : winamax.fr
 - Chaîne : 200 https://www.winamax.fr/conditions-generales
 - Hôte final : www.winamax.fr
@@ -145,7 +145,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://www.pmu.fr/sport/
 
-- Date de la requête : 2026-12-21T09:14:01.196Z
+- Date de la requête : 2026-12-21T12:01:16.850Z
 - Domaine attendu : pmu.fr
 - Chaîne : 200 https://www.pmu.fr/sport/
 - Hôte final : www.pmu.fr
@@ -156,7 +156,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees
 
-- Date de la requête : 2026-12-21T09:14:01.991Z
+- Date de la requête : 2026-12-21T12:01:18.331Z
 - Domaine attendu : anj.fr
 - Chaîne : 200 https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees
 - Hôte final : www.anj.fr
@@ -169,7 +169,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://www.joueurs-info-service.fr/
 
-- Date de la requête : 2026-12-21T09:14:02.905Z
+- Date de la requête : 2026-12-21T12:01:19.224Z
 - Domaine attendu : joueurs-info-service.fr
 - Chaîne : 403 https://www.joueurs-info-service.fr/
 - Hôte final : www.joueurs-info-service.fr
@@ -182,7 +182,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://interdictiondejeux.anj.fr/
 
-- Date de la requête : 2026-12-21T09:14:03.764Z
+- Date de la requête : 2026-12-21T12:01:20.625Z
 - Domaine attendu : anj.fr
 - Chaîne : 200 https://interdictiondejeux.anj.fr/
 - Hôte final : interdictiondejeux.anj.fr
@@ -195,7 +195,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-148_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Betclic.pdf
 
-- Date de la requête : 2026-12-21T09:14:05.401Z
+- Date de la requête : 2026-12-21T12:01:22.460Z
 - Domaine attendu : anj.fr
 - Chaîne : 200 https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-148_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Betclic.pdf
 - Hôte final : anj.fr
@@ -208,7 +208,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-146_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_BES.pdf
 
-- Date de la requête : 2026-12-21T09:14:07.815Z
+- Date de la requête : 2026-12-21T12:01:25.445Z
 - Domaine attendu : anj.fr
 - Chaîne : 200 https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-146_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_BES.pdf
 - Hôte final : anj.fr
@@ -221,7 +221,7 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://anj.fr/sites/default/files/2024-04/D%C3%A9cision%202024-107_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Winamax.pdf
 
-- Date de la requête : 2026-12-21T09:14:10.834Z
+- Date de la requête : 2026-12-21T12:01:28.729Z
 - Domaine attendu : anj.fr
 - Chaîne : 200 https://anj.fr/sites/default/files/2024-04/D%C3%A9cision%202024-107_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Winamax.pdf
 - Hôte final : anj.fr
@@ -234,12 +234,12 @@ Généré le 2026-12-21T09:14:12.735Z par `scripts/check-operator-links.mjs`.
 
 #### https://www.cnil.fr/
 
-- Date de la requête : 2026-12-21T09:14:11.761Z
+- Date de la requête : 2026-12-21T12:01:29.840Z
 - Domaine attendu : cnil.fr
 - Chaîne : 301 https://www.cnil.fr/ → 200 https://www.cnil.fr/fr
 - Hôte final : www.cnil.fr
 - TLS www.cnil.fr : valide, TLSv1.3, émetteur Sectigo (Europe) SL, expire May  8 23:59:59 2027 GMT
-- Content-Type : text/html; charset=UTF-8 ; taille : 85378 octets ; texte visible : 5255 caractères
+- Content-Type : text/html; charset=UTF-8 ; taille : 85369 octets ; texte visible : 5255 caractères
 - Titre : Particulier | CNIL
 - Présent sur : /politique-de-confidentialite/
 - Attribut rel : "noopener noreferrer"

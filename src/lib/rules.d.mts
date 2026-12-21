@@ -34,6 +34,11 @@ export declare function productionBlockers(input: {
   operators: AnyOperator[];
   audit: unknown;
   governmentLogoExists: boolean;
+}): string[];
+export declare function productionWarnings(input: {
+  siteConfig: AnyConfig;
+  operators: AnyOperator[];
+  audit: unknown;
   evidenceExists: (relativePath: string) => boolean;
   now?: number;
 }): string[];
