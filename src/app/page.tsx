@@ -84,8 +84,8 @@ function CommercialDisclosure() {
         {body}
         {publishedOperators.some(hasCampaignLink) ? (
           <p className="mt-2">
-            Les liens «&nbsp;Site officiel&nbsp;» comportent des paramètres de campagne (utm), qui indiquent à
-            l&apos;opérateur l&apos;origine de la visite. Ils sont identiques pour tous les visiteurs.
+            Les liens «&nbsp;Site officiel&nbsp;» comportent des paramètres de campagne
+            (utm), identiques pour tous les visiteurs.
           </p>
         ) : null}
         <p className="mt-2">

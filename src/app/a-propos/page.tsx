@@ -49,8 +49,7 @@ export default function AboutPage() {
         {siteConfig.ACTUAL_COMMERCIAL_RELATIONSHIPS.length > 0
           ? "Ce site perçoit une rémunération pour des liens vers des opérateurs présentés, signalés par la mention « Lien rémunéré ». "
           : null}
-        Les raisons de la sélection, la manière dont les informations sont vérifiées et l&apos;éventuelle influence
-        d&apos;une rémunération sont expliquées dans notre <Link href="/methodologie/">méthodologie</Link>.
+        Les critères de sélection, la manière dont les informations sont vérifiées et la rémunération du site sont expliquées dans notre <Link href="/methodologie/">méthodologie</Link>.
       </p>
 
       <h2>Signaler une erreur</h2>

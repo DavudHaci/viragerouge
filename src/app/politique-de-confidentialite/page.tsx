@@ -39,8 +39,8 @@ export default function PrivacyPage() {
 
       <h2>Journaux techniques du serveur</h2>
       <p>
-        Comme tout site web, chaque consultation génère des journaux techniques chez notre hébergeur,{" "}
-        {publisher("HOSTING_PROVIDER")}. Ils contiennent notamment l&apos;adresse IP, la date et l&apos;heure de la
+        Comme tout site web, chaque consultation génère des journaux techniques chez notre hébergeur{" "}
+        ({publisher("HOSTING_PROVIDER")}). Ils contiennent notamment l&apos;adresse IP, la date et l&apos;heure de la
         requête, la page demandée, le code de réponse et l&apos;identifiant du navigateur (user agent). L&apos;adresse de
         la page demandée peut comporter des paramètres, par exemple un identifiant de clic publicitaire (gclid) ou des
         paramètres de campagne (utm) si vous arrivez depuis une annonce. Le site ne lit pas ces paramètres et ne les
@@ -50,7 +50,8 @@ export default function PrivacyPage() {
         <li>Finalités&nbsp;: fonctionnement du site, sécurité, détection et prévention des abus.</li>
         <li>Base légale&nbsp;: intérêt légitime de l&apos;éditeur à assurer la sécurité du site (article 6.1.f du RGPD).</li>
         <li>Durée de conservation&nbsp;: {publisher("SERVER_LOG_RETENTION")}.</li>
-        <li>Destinataire&nbsp;: l&apos;hébergeur, agissant en qualité de sous-traitant.</li>
+        <li>Destinataire&nbsp;: l&apos;hébergeur, qui agit comme sous-traitant pour ces journaux et comme responsable de
+          traitement pour certaines données techniques qu&apos;il génère lui-même.</li>
         <li>Lieu de traitement&nbsp;: {publisher("HOSTING_DATA_LOCATION")}.</li>
       </ul>
 
@@ -69,8 +70,7 @@ export default function PrivacyPage() {
       <h2>Liens vers les sites des opérateurs</h2>
       <p>
         Les liens «&nbsp;Site officiel&nbsp;» mènent directement au site de l&apos;opérateur. Ils peuvent comporter des
-        paramètres de campagne (utm), identiques pour tous les visiteurs, qui indiquent l&apos;origine de la visite sans
-        vous identifier. Nous ne transmettons
+        paramètres de campagne (utm), identiques pour tous les visiteurs, qui ne vous identifient pas. Nous ne transmettons
         aucune donnée vous concernant à l&apos;opérateur, et nos liens sont configurés pour ne pas transmettre
         l&apos;adresse de la page d&apos;origine. Une fois sur le site de l&apos;opérateur, c&apos;est sa propre
         politique de confidentialité qui s&apos;applique.

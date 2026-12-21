@@ -82,7 +82,8 @@ export default function LegalNoticePage() {
       <h2>Nature du site</h2>
       <p>
         Ce site est une publication d&apos;information. Il n&apos;est pas un opérateur de jeux d&apos;argent et de
-        hasard&nbsp;: il ne propose aucun jeu, ne prend aucun pari et ne reçoit aucun fonds. Il ne détient pas
+        hasard&nbsp;: il ne propose aucun jeu, ne prend aucun pari et ne reçoit ni mise ni
+        dépôt de joueurs. Il ne détient pas
         d&apos;agrément de l&apos;Autorité nationale des jeux.
         {siteConfig.ACTUAL_COMMERCIAL_RELATIONSHIPS.length > 0
           ? " Il perçoit une rémunération pour des liens vers des opérateurs présentés, signalés par la mention « Lien rémunéré »."

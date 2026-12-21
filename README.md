@@ -1,4 +1,4 @@
-# Virage Rouge (nom provisoire)
+# Virage Rouge
 
 Site éditorial en français (fr-FR) présentant des informations factuelles sur des opérateurs de paris sportifs agréés par l'ANJ. Le site ne prend aucun pari, ne reçoit aucun dépôt et n'ouvre aucun compte.
 
@@ -91,4 +91,4 @@ Sinon, l'URL officielle est utilisée. Ne jamais inventer d'identifiant d'affili
 
 ## État actuel
 
-`npm run check:prelaunch` liste les points bloquants. La production reste bloquée tant que les informations éditeur et les vérifications de liens depuis la France ne sont pas fournis.
+`npm run check:prelaunch` liste les points bloquants. La production reste bloquée tant que les vérifications de liens depuis la France ne sont pas consignées.

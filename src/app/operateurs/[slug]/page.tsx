@@ -67,7 +67,7 @@ export default async function OperatorPage(props: PageProps<"/operateurs/[slug]"
             <span className="mt-3 block text-2xl sm:text-3xl">Paris sportifs sur {op.officialDomain}</span>
           </h1>
           <p className="mt-5 max-w-2xl text-lg">{op.description}</p>
-          <p className="mt-2 text-sm">Informations vérifiées le {formatDateFr(op.lastVerified)}.</p>
+          <p className="mt-2 text-sm">Agrément vérifié le {formatDateFr(op.lastVerified)}.</p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
             <OperatorLink
               operator={op}
@@ -185,12 +185,11 @@ export default async function OperatorPage(props: PageProps<"/operateurs/[slug]"
           )}
           {hasCampaignLink(op) ? (
             <p>
-              Ce lien comporte des paramètres de campagne (utm), qui indiquent à l&apos;opérateur l&apos;origine de la
-              visite. Ils sont identiques pour tous les visiteurs.
+              Ce lien comporte des paramètres de campagne (utm), identiques pour tous les visiteurs.
             </p>
           ) : null}
           <p>
-            Cette fiche est rédigée par notre rédaction. L&apos;opérateur ne la relit pas avant publication.{" "}
+            Cette fiche est rédigée par l&apos;éditeur du site. L&apos;opérateur ne la relit pas avant publication.{" "}
             <Link href="/methodologie/">Notre méthodologie</Link>.
           </p>
         </section>

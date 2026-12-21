@@ -36,8 +36,7 @@ export default function MethodologyPage() {
       <p>
         La sélection est volontairement limitée ({publishedOperators.length}{" "}
         {publishedOperators.length > 1 ? "opérateurs" : "opérateur"} à ce jour). Elle ne prétend pas couvrir
-        l&apos;ensemble du marché français. Un opérateur agréé peut ne pas figurer ici simplement parce que nous ne
-        l&apos;avons pas encore vérifié.
+        l&apos;ensemble du marché français. D&apos;autres opérateurs agréés par l&apos;ANJ ne figurent pas ici.
       </p>
 
       <h2>Rémunération et ordre d&apos;affichage</h2>
