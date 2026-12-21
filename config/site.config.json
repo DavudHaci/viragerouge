@@ -1,0 +1,50 @@
+{
+  "$comment": "Configuration éditeur centrale. Les valeurs null sont des informations non encore fournies : elles bloquent la publication en production (npm run build:production). Ne jamais inventer ces informations. Champs facultatifs ou conditionnels : voir README.md.",
+  "WEBSITE_NAME": "Virage Rouge",
+  "WEBSITE_DOMAIN": "https://viragerouge.com",
+  "PUBLISHER_TYPE": "individual",
+  "PUBLISHER_NAME": "Paolo Raffone",
+  "PUBLISHER_LEGAL_STATUS": "personne physique",
+  "PUBLISHER_REGISTRATION": null,
+  "PUBLISHER_SHARE_CAPITAL": null,
+  "PUBLISHER_VAT_NUMBER": null,
+  "COUNTRY_OF_ESTABLISHMENT": "Italie",
+  "PUBLISHER_ESTABLISHED_IN_EEA": true,
+  "EU_REPRESENTATIVE": null,
+  "PUBLISHER_ADDRESS": "Via Colleferro, 36, 00189 Roma, Italie",
+  "PUBLISHER_PHONE": null,
+  "CONTACT_EMAIL": "raffonepaolo933@gmail.com",
+  "EMAIL_PROVIDER": "Google (service Gmail)",
+  "PUBLICATION_DIRECTOR": "Paolo Raffone",
+  "EDITORIAL_MANAGER": null,
+  "DATA_CONTROLLER": "Paolo Raffone",
+  "DPO_CONTACT": null,
+  "HOSTING_PROVIDER": "Vercel Inc.",
+  "HOSTING_ADDRESS": "440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis",
+  "HOSTING_PHONE": null,
+  "HOSTING_DATA_LOCATION": "réseau mondial de Vercel, qui compte une région à Paris ; ses principales installations de traitement se trouvent aux États-Unis",
+  "DATA_TRANSFERS_OUTSIDE_EEA": "Vercel Inc. peut traiter les journaux techniques aux États-Unis. Cette société déclare adhérer au cadre de protection des données UE–États-Unis (Data Privacy Framework), et son accord de traitement des données intègre les clauses contractuelles types de la Commission européenne. Google, qui fournit notre messagerie, peut aussi traiter des messages hors de l'Espace économique européen et déclare adhérer au même cadre.",
+  "SERVER_LOG_RETENTION": "un jour pour les journaux que l'éditeur peut consulter ; l'hébergeur conserve ses propres données techniques pendant la durée nécessaire décrite dans sa politique de confidentialité",
+  "CONTACT_DATA_RETENTION": "12 mois après le dernier échange",
+  "USES_ANALYTICS_OR_ADS_TAGS": false,
+  "ACTUAL_COMMERCIAL_RELATIONSHIPS": [
+    {
+      "operatorSlug": "betclic",
+      "type": "commission à l'acquisition (CPA)",
+      "affectsOrdering": false
+    },
+    {
+      "operatorSlug": "bwin",
+      "type": "commission à l'acquisition (CPA)",
+      "affectsOrdering": false
+    },
+    {
+      "operatorSlug": "winamax",
+      "type": "commission à l'acquisition (CPA)",
+      "affectsOrdering": false
+    }
+  ],
+  "COMMERCIAL_RELATIONSHIPS_CONFIRMED": true,
+  "GOVERNMENT_LOGO_PATH": "/gouvernement.webp",
+  "LAST_EDITORIAL_REVIEW": "2026-12-21"
+}

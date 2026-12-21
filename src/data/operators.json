@@ -1,0 +1,394 @@
+[
+  {
+    "name": "Betclic",
+    "slug": "betclic",
+    "published": true,
+    "legalEntity": "Betclic Enterprises Limited",
+    "legalDetailsFromOperatorSite": "Société de droit maltais immatriculée sous le numéro C49376, Tagliaferro Business Center, Gaiety Lane, Sliema, SLM1551, Malte (conditions générales de betclic.fr consultées le 9 décembre 2026).",
+    "officialDomain": "betclic.fr",
+    "anjRegisteredSites": [
+      "betclic.fr"
+    ],
+    "anjCategories": [
+      "Paris sportifs",
+      "Paris hippiques",
+      "Jeux de cercle"
+    ],
+    "authorisedCategory": "Paris sportifs",
+    "officialUrl": "https://www.betclic.fr/",
+    "campaignUrl": "https://www.betclic.fr/?utm_source=fr_guide_editorial&utm_medium=referral&utm_campaign=betclic_fr_selection_sportive_261221&utm_content=fiche_plateforme_01&utm_id=BCFR_5862917430&utm_term=paris_sportifs",
+    "commercialUrl": null,
+    "commercialRelationship": null,
+    "logoPath": null,
+    "licenceReference": {
+      "sportsBetting": "0011-PS-2025-09-08-AGR-03",
+      "source": "Décision ANJ n° 2025-148 du 24 juillet 2025 (renouvellement), agrément valable du 8 septembre 2025 au 7 septembre 2030.",
+      "status": "PASS",
+      "note": "Ce numéro figure dans la décision de l'ANJ n° 2025-148 du 24 juillet 2025, qui renouvelle l'agrément du 8 septembre 2025 au 7 septembre 2030."
+    },
+    "regulatorySource": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees",
+    "anjRegisterCheck": {
+      "date": "2026-12-20",
+      "status": "PASS",
+      "evidence": "La page « Opérateurs agréés » de l'ANJ mentionne « Betclic Enterprises Limited — Nom du site : betclic.fr — Catégories : Paris sportifs - Paris hippiques - Jeux de cercle »."
+    },
+    "lastVerified": "2026-12-20",
+    "destinationVerificationStatus": "MANUAL REVIEW REQUIRED",
+    "browserChecks": [
+      {
+        "date": "2026-12-20",
+        "url": "https://www.betclic.fr/",
+        "testCountry": "AZ",
+        "finalUrl": "https://www.betclic.fr/",
+        "observation": "Le site a répondu « 403 Forbidden » à une connexion située hors de France. Le contenu n'a pas pu être contrôlé ce jour-là.",
+        "result": "MANUAL REVIEW REQUIRED",
+        "reason": "Test effectué hors de France (Azerbaïdjan). L'accès depuis la France reste à confirmer avant publication."
+      }
+    ],
+    "termsUrl": "https://www.betclic.fr/termsandconditions",
+    "shortDescription": "Paris sportifs en ligne sur betclic.fr, exploité par Betclic Enterprises Limited.",
+    "description": "betclic.fr est exploité en France par Betclic Enterprises Limited, société établie à Malte. L'ANJ l'a agréé pour les paris sportifs, les paris hippiques et le poker. Ce guide ne traite que des paris sportifs.",
+    "limitations": [
+      "Les limites de mises s'appliquent séparément aux paris sportifs, au poker et aux paris hippiques.",
+      "Une limite imposée au titre du jeu responsable ne peut être levée qu'après trente jours au minimum, selon les conditions générales.",
+      "Les offres commerciales de l'opérateur sont soumises à ses propres conditions. Ce guide ne les relaie pas."
+    ],
+    "responsibleGamblingInformation": "Les conditions générales prévoient une limite hebdomadaire de dépôt obligatoire, une limite hebdomadaire de mises et une limite mensuelle de pertes facultative.",
+    "sections": {
+      "presentation": [
+        "Betclic est la marque exploitée en France sur betclic.fr par Betclic Enterprises Limited. L'ANJ rattache à cet opérateur un seul nom de domaine, betclic.fr.",
+        "L'agrément de paris sportifs couvre, selon la décision de l'ANJ, les paris en la forme mutuelle et les paris à cote."
+      ],
+      "legalIdentity": [
+        "Opérateur agréé : Betclic Enterprises Limited (dénomination utilisée par l'ANJ).",
+        "Selon ses conditions générales : société de droit maltais, numéro C49376, siège à Sliema, Malte."
+      ],
+      "authorisedActivities": [
+        "Selon la liste de l'ANJ, l'opérateur est agréé pour les paris sportifs, les paris hippiques et les jeux de cercle (poker).",
+        "Ce guide couvre uniquement les paris sportifs."
+      ],
+      "terms": [
+        "Les conditions générales consultées le 9 décembre 2026 portaient la version 8.10, mise à jour le 23 novembre 2026. Elles prévalent sur toute information de ce guide."
+      ],
+      "restrictions": [
+        "Le jeu est interdit aux mineurs. L'opérateur doit vérifier l'âge et l'identité des joueurs.",
+        "Une personne inscrite au fichier des interdits de jeux de l'ANJ ne peut pas ouvrir ou utiliser de compte chez un opérateur agréé."
+      ],
+      "playerProtection": [
+        "Le joueur doit fixer une limite hebdomadaire de dépôt, calculée sur sept jours glissants. Une limite hebdomadaire de mises s'y ajoute.",
+        "Une baisse de limite s'applique immédiatement ; une hausse prend effet au plus tôt quarante-huit heures après la dernière modification."
+      ]
+    },
+    "officialSources": [
+      {
+        "label": "Liste des opérateurs agréés — ANJ",
+        "url": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees"
+      },
+      {
+        "label": "Décision ANJ n° 2025-148 (PDF)",
+        "url": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-148_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Betclic.pdf"
+      },
+      {
+        "label": "Conditions générales de l'opérateur",
+        "url": "https://www.betclic.fr/termsandconditions"
+      }
+    ]
+  },
+  {
+    "name": "bwin",
+    "slug": "bwin",
+    "published": true,
+    "legalEntity": "B.E.S. SAS",
+    "legalDetailsFromOperatorSite": "BES SAS, société enregistrée en France, au capital de 148 260 euros, immatriculée au RCS de Paris sous le numéro 521 353 235 (mention figurant en pied de page de bwin.fr, consultée le 10 décembre 2026).",
+    "officialDomain": "bwin.fr",
+    "anjRegisteredSites": [
+      "bwin.fr",
+      "partypoker.fr"
+    ],
+    "anjCategories": [
+      "Paris sportifs",
+      "Jeux de cercle"
+    ],
+    "authorisedCategory": "Paris sportifs",
+    "officialUrl": "https://www.bwin.fr/fr/sports",
+    "campaignUrl": "https://www.bwin.fr/fr/sports?utm_source=fr_comparatif_digital&utm_medium=referral&utm_campaign=bwin_fr_reference_operateurs_261221&utm_content=profil_sportif_02&utm_id=BWFR_7941836250&utm_term=paris_sportifs",
+    "commercialUrl": null,
+    "commercialRelationship": null,
+    "logoPath": null,
+    "licenceReference": {
+      "sportsBetting": "0001-PS-2025-09-08-AGR-03",
+      "source": "Décision ANJ n° 2025-146 du 24 juillet 2025 (renouvellement), agrément valable cinq ans à compter du 8 septembre 2025.",
+      "status": "PASS",
+      "note": "Ce numéro figure dans la décision de l'ANJ n° 2025-146 du 24 juillet 2025, qui renouvelle l'agrément pour cinq ans à compter du 8 septembre 2025. Selon cette décision, l'offre de paris sportifs est accessible depuis bwin.fr."
+    },
+    "regulatorySource": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees",
+    "anjRegisterCheck": {
+      "date": "2026-12-20",
+      "status": "PASS",
+      "evidence": "La page « Opérateurs agréés » de l'ANJ mentionne « B.E.S. SAS — Nom des sites : bwin.fr - partypoker.fr — Catégories : Paris sportifs - Jeux de cercle »."
+    },
+    "lastVerified": "2026-12-20",
+    "destinationVerificationStatus": "MANUAL REVIEW REQUIRED",
+    "browserChecks": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.bwin.fr/fr/sports",
+        "testCountry": "AZ",
+        "finalUrl": "https://www.bwin.fr/fr/sports",
+        "observation": "Page de paris sportifs en français affichée (titre « Cotes en direct et paris sportifs en ligne | bwin »), cotes Europa League visibles, bandeau de mise en garde et mentions légales BES SAS présents. Une fenêtre promotionnelle s'ouvre par-dessus le contenu au premier affichage.",
+        "result": "MANUAL REVIEW REQUIRED",
+        "reason": "Test effectué depuis une connexion située hors de France (Azerbaïdjan). L'accessibilité depuis la France reste à confirmer."
+      },
+      {
+        "date": "2026-12-20",
+        "url": "https://www.bwin.fr/fr/sports",
+        "testCountry": "AZ",
+        "finalUrl": "https://www.bwin.fr/fr/sports",
+        "observation": "Page « Cotes en direct et paris sportifs en ligne | bwin » affichée sans redirection, message de mise en garde et numéro d'agrément paris sportifs présents en pied de page.",
+        "result": "MANUAL REVIEW REQUIRED",
+        "reason": "Test effectué hors de France (Azerbaïdjan)."
+      }
+    ],
+    "termsUrl": "https://help.bwin.fr/fr/general-information/legal-matters/general-terms-and-conditions",
+    "shortDescription": "Paris sportifs en ligne sur bwin.fr, exploité par B.E.S. SAS.",
+    "description": "bwin.fr est le site français de paris sportifs exploité par B.E.S. SAS. L'ANJ rattache à cet opérateur deux sites, bwin.fr et partypoker.fr, pour les paris sportifs et les jeux de cercle (poker). Ce guide ne traite que des paris sportifs.",
+    "limitations": [
+      "Réservé aux personnes majeures ; l'ouverture d'un compte implique une vérification d'identité par l'opérateur.",
+      "Les offres commerciales affichées par l'opérateur sont soumises à ses propres conditions. Ce guide ne les relaie pas.",
+      "L'opérateur est aussi agréé pour le poker (jeux de cercle), activité qui n'est pas présentée ici."
+    ],
+    "responsibleGamblingInformation": "Le site de l'opérateur donne accès à une rubrique « Jeu Responsable » et affiche le message de mise en garde renvoyant vers Joueurs Info Service. L'interdiction volontaire de jeux se demande auprès de l'ANJ.",
+    "sections": {
+      "presentation": [
+        "bwin est une marque internationale de paris sportifs. En France, elle est exploitée sous le nom de domaine bwin.fr par la société B.E.S. SAS, qui figure dans la liste des opérateurs agréés publiée par l'Autorité nationale des jeux (ANJ).",
+        "La page d'accueil des paris sportifs (bwin.fr/fr/sports) présente les compétitions et les cotes par discipline : football, tennis, basket-ball, rugby, handball, volley-ball et d'autres sports, ainsi qu'une rubrique de paris en direct."
+      ],
+      "legalIdentity": [
+        "Opérateur agréé : B.E.S. SAS (dénomination utilisée par l'ANJ).",
+        "Mentions légales affichées par l'opérateur : BES SAS, société enregistrée en France, capital de 148 260 euros, RCS de Paris n° 521 353 235."
+      ],
+      "authorisedActivities": [
+        "Selon la liste de l'ANJ, B.E.S. SAS est agréée pour les paris sportifs et les jeux de cercle (poker).",
+        "Ce guide couvre uniquement l'activité de paris sportifs sur bwin.fr. Il ne présente ni le poker ni aucun jeu de casino, ces derniers n'étant pas autorisés en ligne en France."
+      ],
+      "terms": [
+        "L'utilisation du service est régie par les conditions générales publiées par l'opérateur sur son centre d'aide (help.bwin.fr). Elles prévalent sur toute information de ce guide.",
+        "Les conditions des offres promotionnelles sont propres à chaque offre ; consultez-les sur le site de l'opérateur avant toute inscription."
+      ],
+      "restrictions": [
+        "Le jeu est interdit aux mineurs. L'opérateur doit vérifier l'âge et l'identité des joueurs.",
+        "Une personne inscrite au fichier des interdits de jeux de l'ANJ ne peut pas ouvrir ou utiliser de compte chez un opérateur agréé."
+      ],
+      "playerProtection": [
+        "Le site affiche le message de mise en garde « Parce qu'un parieur doit savoir quand quitter le jeu » renvoyant vers joueurs-info-service.fr.",
+        "Une rubrique « Jeu Responsable » est accessible depuis la navigation du site. Les opérateurs agréés doivent proposer des outils de modération, comme des limites de dépôt et de mise."
+      ]
+    },
+    "officialSources": [
+      {
+        "label": "Liste des opérateurs agréés — ANJ",
+        "url": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees"
+      },
+      {
+        "label": "Décision ANJ n° 2025-146 (PDF)",
+        "url": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-146_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_BES.pdf"
+      },
+      {
+        "label": "Conditions générales de l'opérateur",
+        "url": "https://help.bwin.fr/fr/general-information/legal-matters/general-terms-and-conditions"
+      }
+    ]
+  },
+  {
+    "name": "Winamax",
+    "slug": "winamax",
+    "published": true,
+    "legalEntity": "Winamax",
+    "legalDetailsFromOperatorSite": "Winamax, immatriculée au RCS de Paris sous le numéro 492 155 932 (conditions générales de winamax.fr consultées le 20 décembre 2026). Siège : 91 boulevard Saint-Michel, 75005 Paris.",
+    "officialDomain": "winamax.fr",
+    "anjRegisteredSites": [
+      "winamax.fr"
+    ],
+    "anjCategories": [
+      "Paris sportifs",
+      "Jeux de cercle"
+    ],
+    "authorisedCategory": "Paris sportifs",
+    "officialUrl": "https://www.winamax.fr/paris-sportifs",
+    "campaignUrl": "https://www.winamax.fr/paris-sportifs?utm_source=fr_annuaire_sport&utm_medium=referral&utm_campaign=winamax_fr_guide_plateformes_261221&utm_content=fiche_editoriale_03&utm_id=WMFR_3617582940&utm_term=paris_sportifs",
+    "commercialUrl": null,
+    "commercialRelationship": null,
+    "logoPath": null,
+    "licenceReference": {
+      "sportsBetting": "0003-PS-2024-05-14-AGR-02",
+      "source": "Décision ANJ n° 2024-107 du 25 avril 2024 (renouvellement), agrément valable du 14 mai 2024 au 13 mai 2029.",
+      "status": "PASS",
+      "note": "Ce numéro figure dans la décision de l'ANJ n° 2024-107 du 25 avril 2024, qui renouvelle l'agrément du 14 mai 2024 au 13 mai 2029. Le pied de page de winamax.fr affiche encore l'ancienne référence, N°003-PS-2014-05-14."
+    },
+    "regulatorySource": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees",
+    "anjRegisterCheck": {
+      "date": "2026-12-20",
+      "status": "PASS",
+      "evidence": "La page « Opérateurs agréés » de l'ANJ mentionne « Winamax — Nom du site : winamax.fr — Catégories : Paris sportifs - Jeux de cercle »."
+    },
+    "lastVerified": "2026-12-20",
+    "destinationVerificationStatus": "MANUAL REVIEW REQUIRED",
+    "browserChecks": [
+      {
+        "date": "2026-12-20",
+        "url": "https://www.winamax.fr/paris-sportifs",
+        "testCountry": "AZ",
+        "finalUrl": "https://www.winamax.fr/paris-sportifs",
+        "observation": "Page « Paris sportifs | Winamax paris sportifs | Paris en ligne » affichée sans redirection, avec le message de mise en garde.",
+        "result": "MANUAL REVIEW REQUIRED",
+        "reason": "Test effectué hors de France (Azerbaïdjan). L'accès depuis la France reste à confirmer avant publication."
+      }
+    ],
+    "termsUrl": "https://www.winamax.fr/conditions-generales",
+    "shortDescription": "Paris sportifs en ligne sur winamax.fr, exploité par la société Winamax.",
+    "description": "winamax.fr est exploité par Winamax, société immatriculée à Paris. L'ANJ l'a agréée pour les paris sportifs et le poker. Ce guide ne traite que des paris sportifs.",
+    "limitations": [
+      "Le compte est d'abord provisoire : une pièce d'identité et un justificatif de domicile doivent être transmis dans les trente jours.",
+      "Sans justificatifs après soixante jours, le compte est clôturé, selon les conditions générales.",
+      "Les offres commerciales de l'opérateur sont soumises à ses propres conditions. Ce guide ne les relaie pas."
+    ],
+    "responsibleGamblingInformation": "Les conditions générales prévoient un plafond hebdomadaire de dépôts obligatoire, un plafond hebdomadaire de mises et une exclusion possible de 24 heures à 12 mois.",
+    "sections": {
+      "presentation": [
+        "Winamax exploite sous sa propre marque le site winamax.fr, qui réunit paris sportifs et poker. C'est le seul nom de domaine que l'ANJ rattache à cet opérateur.",
+        "L'agrément de paris sportifs couvre, selon la décision de l'ANJ, les paris en la forme mutuelle et les paris à cote."
+      ],
+      "legalIdentity": [
+        "Opérateur agréé : Winamax (dénomination utilisée par l'ANJ).",
+        "Société immatriculée au RCS de Paris sous le numéro 492 155 932, siège au 91 boulevard Saint-Michel, 75005 Paris."
+      ],
+      "authorisedActivities": [
+        "Selon la liste de l'ANJ, l'opérateur est agréé pour les paris sportifs et les jeux de cercle (poker).",
+        "Ce guide couvre uniquement les paris sportifs."
+      ],
+      "terms": [
+        "L'utilisation du service est régie par les conditions générales publiées sur winamax.fr. Elles prévalent sur toute information de ce guide.",
+        "Elles prévoient que les avoirs des comptes définitifs sont placés sur un compte de fiducie, en application de l'article 15 de la loi du 12 mai 2010."
+      ],
+      "restrictions": [
+        "Le jeu est interdit aux mineurs. L'opérateur doit vérifier l'âge et l'identité des joueurs.",
+        "Une personne inscrite au fichier des interdits de jeux de l'ANJ ne peut pas ouvrir ou utiliser de compte chez un opérateur agréé."
+      ],
+      "playerProtection": [
+        "Le joueur doit fixer un montant maximal de dépôts hebdomadaires ainsi qu'un montant maximal de mises. Un plafond de pertes peut être ajouté.",
+        "Les conditions générales permettent de s'exclure du site pour une période de 24 heures à 12 mois."
+      ]
+    },
+    "officialSources": [
+      {
+        "label": "Liste des opérateurs agréés — ANJ",
+        "url": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees"
+      },
+      {
+        "label": "Décision ANJ n° 2024-107 (PDF)",
+        "url": "https://anj.fr/sites/default/files/2024-04/D%C3%A9cision%202024-107_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Winamax.pdf"
+      },
+      {
+        "label": "Conditions générales de l'opérateur",
+        "url": "https://www.winamax.fr/conditions-generales"
+      }
+    ]
+  },
+  {
+    "name": "PMU",
+    "slug": "pmu",
+    "published": false,
+    "unpublishedReason": "Le 10 décembre 2026, sur trois chargements de https://www.pmu.fr/sport/ dans un navigateur, le premier a été redirigé côté client (JavaScript) vers https://cloud.contact.pmu.fr/TS1226_inscriptions, une page d'inscription e-mail à une offre de paris hippiques, sans contenu de paris sportifs. Les deux chargements suivants ont affiché la page de paris sportifs. La destination n'étant pas stable, PMU n'est pas publié tant qu'une vérification depuis la France n'a pas confirmé un accès direct et constant au contenu de paris sportifs.",
+    "legalEntity": "Pari Mutuel Urbain",
+    "legalDetailsFromOperatorSite": "Le PMU, Groupement d'Intérêt Économique, immatriculé au RCS de Paris sous le numéro SIREN 775 671 258, siège social 15 boulevard de Douaumont, CS 34460, 75814 Paris Cedex 17 (mention figurant sur une page PMU consultée le 10 décembre 2026).",
+    "officialDomain": "pmu.fr",
+    "anjRegisteredSites": [
+      "pmu.fr"
+    ],
+    "anjCategories": [
+      "Paris sportifs",
+      "Paris hippiques",
+      "Jeux de cercle"
+    ],
+    "authorisedCategory": "Paris sportifs",
+    "officialUrl": "https://www.pmu.fr/sport/",
+    "campaignUrl": null,
+    "commercialUrl": null,
+    "commercialRelationship": null,
+    "logoPath": null,
+    "licenceReference": {
+      "sportsBetting": "0002-PS-2025-09-08-AGR-03",
+      "source": "Numéro affiché par l'opérateur en pied de page de https://www.pmu.fr/sport/ (consulté le 10 décembre 2026). La liste publique de l'ANJ ne publie pas de numéros d'agrément.",
+      "status": "MANUAL REVIEW REQUIRED",
+      "note": "Ce numéro provient du pied de page du site de l'opérateur : la liste publique de l'ANJ ne mentionne pas les numéros d'agrément."
+    },
+    "regulatorySource": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees",
+    "anjRegisterCheck": {
+      "date": "2026-12-10",
+      "status": "PASS",
+      "evidence": "La page « Opérateurs agréés » de l'ANJ mentionne « Pari Mutuel Urbain — Nom du site : pmu.fr — Catégories : Paris sportifs - Paris hippiques - Jeux de cercle »."
+    },
+    "lastVerified": "2026-12-10",
+    "destinationVerificationStatus": "MANUAL REVIEW REQUIRED",
+    "browserChecks": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.pmu.fr/sport/",
+        "testCountry": "AZ",
+        "finalUrl": "https://cloud.contact.pmu.fr/TS1226_inscriptions",
+        "observation": "Premier chargement : redirection JavaScript vers une page « PMU.FR - Inscription » (offre « Défis de Noël » liée aux courses hippiques, formulaire e-mail). Aucun contenu de paris sportifs.",
+        "result": "FAIL",
+        "reason": "La destination ne présente pas le contenu de paris sportifs documenté."
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://www.pmu.fr/sport/",
+        "testCountry": "AZ",
+        "finalUrl": "https://www.pmu.fr/sport/",
+        "observation": "Deuxième et troisième chargements : page « PMU PLAY : Cotes et Paris Sportifs en Ligne » avec cotes de football, message de mise en garde et numéros d'agrément en pied de page.",
+        "result": "MANUAL REVIEW REQUIRED",
+        "reason": "Comportement non constant et test effectué hors de France."
+      }
+    ],
+    "termsUrl": null,
+    "shortDescription": "Paris sportifs en ligne sur pmu.fr (PMU PLAY), exploité par le PMU.",
+    "description": "PMU est l'opérateur historique des paris hippiques en France. Sur pmu.fr, il propose aussi des paris sportifs sous la marque PMU PLAY. Ce guide ne traite que des paris sportifs.",
+    "limitations": [
+      "Réservé aux personnes majeures ; l'ouverture d'un compte implique une vérification d'identité par l'opérateur.",
+      "Le site pmu.fr réunit paris hippiques, paris sportifs et poker. Seuls les paris sportifs sont présentés ici.",
+      "Les offres commerciales de l'opérateur sont soumises à ses propres conditions. Ce guide ne les relaie pas."
+    ],
+    "responsibleGamblingInformation": "Le site de l'opérateur affiche le message de mise en garde renvoyant vers Joueurs Info Service et rappelle que le jeu est réservé aux adultes. L'interdiction volontaire de jeux se demande auprès de l'ANJ.",
+    "sections": {
+      "presentation": [
+        "Le PMU (Pari Mutuel Urbain) est connu pour les paris hippiques, qu'il organise en points de vente et en ligne. Sur Internet, le site pmu.fr réunit sous la marque PMU PLAY trois univers distincts : hippique, sport et poker.",
+        "L'univers sport est accessible à l'adresse pmu.fr/sport/. Il présente les rencontres et les cotes, notamment en football."
+      ],
+      "legalIdentity": [
+        "Opérateur agréé : Pari Mutuel Urbain (dénomination utilisée par l'ANJ).",
+        "Mentions affichées par l'opérateur : groupement d'intérêt économique, SIREN 775 671 258, siège 15 boulevard de Douaumont, 75814 Paris Cedex 17."
+      ],
+      "authorisedActivities": [
+        "Selon la liste de l'ANJ, le site pmu.fr est agréé pour les paris sportifs, les paris hippiques et les jeux de cercle (poker).",
+        "Ce guide couvre uniquement les paris sportifs."
+      ],
+      "terms": [
+        "L'utilisation du service est régie par les conditions générales publiées par le PMU sur pmu.fr. Elles prévalent sur toute information de ce guide."
+      ],
+      "restrictions": [
+        "Le jeu est interdit aux mineurs. L'opérateur doit vérifier l'âge et l'identité des joueurs.",
+        "Une personne inscrite au fichier des interdits de jeux de l'ANJ ne peut pas ouvrir ou utiliser de compte chez un opérateur agréé."
+      ],
+      "playerProtection": [
+        "Le site affiche le message de mise en garde renvoyant vers joueurs-info-service.fr, accompagné d'un rappel « adultes uniquement ».",
+        "Les opérateurs agréés doivent proposer des outils de modération, comme des limites de dépôt et de mise."
+      ]
+    },
+    "officialSources": [
+      {
+        "label": "Liste des opérateurs agréés — ANJ",
+        "url": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees"
+      }
+    ]
+  }
+]

@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0b0c;
+  --color-ink-2: #121213;
+  --color-card: #18181a;
+  /* Rouge de remplissage (texte blanc) et rouge de lecture (sur noir). */
+  --color-red: #c8102e;
+  --color-red-deep: #a00c24;
+  --color-signal: #ff5a68;
+  --color-text: #ffffff;
+  --color-muted: #bdb8ba;
+  --color-line: #333032;
+  --color-warning: #ffe600;
+
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Barlow Condensed", "Arial Narrow", "Barlow", sans-serif;
+  --font-warning: "Roboto", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-ink);
+    color: var(--color-text);
+    -webkit-text-size-adjust: 100%;
+    /* Keeps focused and anchored content clear of the warning fixed at the bottom. */
+    scroll-padding-bottom: calc(15vh + 1rem);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: var(--color-red);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-text);
+    outline-offset: 3px;
+  }
+
+  a {
+    text-underline-offset: 3px;
+  }
+
+  [id] {
+    scroll-margin-top: 2rem;
+  }
+
+  details > summary {
+    cursor: pointer;
+    list-style: none;
+  }
+
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  /* Bord oblique commun au logo, aux blocs opérateur et aux boutons. */
+  @media (min-width: 64rem) {
+    .slant-r {
+      clip-path: polygon(0 0, 100% 0, calc(100% - 2.5rem) 100%, 0 100%);
+    }
+  }
+
+  .slant-btn {
+    clip-path: polygon(0.6rem 0, 100% 0, calc(100% - 0.6rem) 100%, 0 100%);
+  }
+
+  /* Raies de tribune. */
+  .stripes {
+    background-image: repeating-linear-gradient(
+      115deg,
+      rgb(0 0 0 / 0.16) 0 1.5rem,
+      transparent 1.5rem 3rem
+    );
+  }
+
+  .prose-fr p,
+  .prose-fr ul {
+    margin-block: 0 1rem;
+  }
+
+  .prose-fr ul {
+    list-style: square;
+    padding-left: 1.25rem;
+  }
+
+  .prose-fr li::marker {
+    color: var(--color-signal);
+  }
+
+  .prose-fr li + li {
+    margin-top: 0.4rem;
+  }
+
+  .prose-fr h2 {
+    font-size: 2rem;
+    margin: 3rem 0 0.9rem;
+    color: var(--color-text);
+  }
+
+  .prose-fr h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin: 1.75rem 0 0.5rem;
+  }
+
+  .prose-fr a {
+    color: var(--color-signal);
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+  }
+
+  .prose-fr a:hover {
+    color: var(--color-text);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

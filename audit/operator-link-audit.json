@@ -1,0 +1,850 @@
+{
+  "generatedAt": "2026-12-21T09:14:12.735Z",
+  "testCountry": "AZ",
+  "userAgent": "Mozilla/5.0 (compatible; OperatorLinkAudit/1.0; editorial destination check; Node.js)",
+  "htmlPagesScanned": 14,
+  "structuralIssues": [],
+  "results": [
+    {
+      "url": "https://www.betclic.fr/",
+      "requestDate": "2026-12-21T09:13:57.068Z",
+      "httpStatus": 403,
+      "redirectChain": [
+        {
+          "url": "https://www.betclic.fr/",
+          "status": 403,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.betclic.fr/",
+      "finalHostname": "www.betclic.fr",
+      "tls": [
+        {
+          "hostname": "www.betclic.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.betclic.fr",
+          "issuer": "Corporation Service Company",
+          "validFrom": "Sep 17 00:00:00 2026 GMT",
+          "validTo": "Apr  3 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html",
+      "contentLength": 3537,
+      "pageTitle": "Betclic - Error 403 Forbidden",
+      "visibleTextLength": 109,
+      "responseAvailable": false,
+      "error": null,
+      "expectedDomain": "betclic.fr",
+      "flags": [
+        "HTTP_403",
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "betclic",
+      "published": true,
+      "pages": [],
+      "rels": [],
+      "automatedStatus": "FAIL",
+      "status": "FAIL",
+      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise."
+    },
+    {
+      "url": "https://www.betclic.fr/?utm_source=fr_guide_editorial&utm_medium=referral&utm_campaign=betclic_fr_selection_sportive_261221&utm_content=fiche_plateforme_01&utm_id=BCFR_5862917430&utm_term=paris_sportifs",
+      "requestDate": "2026-12-21T09:13:57.903Z",
+      "httpStatus": 403,
+      "redirectChain": [
+        {
+          "url": "https://www.betclic.fr/?utm_source=fr_guide_editorial&utm_medium=referral&utm_campaign=betclic_fr_selection_sportive_261221&utm_content=fiche_plateforme_01&utm_id=BCFR_5862917430&utm_term=paris_sportifs",
+          "status": 403,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.betclic.fr/?utm_source=fr_guide_editorial&utm_medium=referral&utm_campaign=betclic_fr_selection_sportive_261221&utm_content=fiche_plateforme_01&utm_id=BCFR_5862917430&utm_term=paris_sportifs",
+      "finalHostname": "www.betclic.fr",
+      "tls": [
+        {
+          "hostname": "www.betclic.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.betclic.fr",
+          "issuer": "Corporation Service Company",
+          "validFrom": "Sep 17 00:00:00 2026 GMT",
+          "validTo": "Apr  3 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html",
+      "contentLength": 3537,
+      "pageTitle": "Betclic - Error 403 Forbidden",
+      "visibleTextLength": 109,
+      "responseAvailable": false,
+      "error": null,
+      "expectedDomain": "betclic.fr",
+      "flags": [
+        "HTTP_403",
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "betclic",
+      "published": true,
+      "pages": [
+        "/",
+        "/operateurs/betclic/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "FAIL",
+      "status": "FAIL",
+      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise."
+    },
+    {
+      "url": "https://www.bwin.fr/fr/sports",
+      "requestDate": "2026-12-21T09:13:58.442Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://www.bwin.fr/fr/sports",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.bwin.fr/fr/sports",
+      "finalHostname": "www.bwin.fr",
+      "tls": [
+        {
+          "hostname": "www.bwin.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.bwin.fr",
+          "issuer": "DigiCert Inc",
+          "validFrom": "Jan  9 00:00:00 2026 GMT",
+          "validTo": "Feb  9 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=utf-8",
+      "contentLength": 130018,
+      "pageTitle": "bwin",
+      "visibleTextLength": 4,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "bwin.fr",
+      "flags": [
+        "JS_RENDERED_CONTENT",
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "bwin",
+      "published": true,
+      "pages": [],
+      "rels": [],
+      "automatedStatus": "MANUAL REVIEW REQUIRED",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://www.bwin.fr/fr/sports?utm_source=fr_comparatif_digital&utm_medium=referral&utm_campaign=bwin_fr_reference_operateurs_261221&utm_content=profil_sportif_02&utm_id=BWFR_7941836250&utm_term=paris_sportifs",
+      "requestDate": "2026-12-21T09:13:59.022Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://www.bwin.fr/fr/sports?utm_source=fr_comparatif_digital&utm_medium=referral&utm_campaign=bwin_fr_reference_operateurs_261221&utm_content=profil_sportif_02&utm_id=BWFR_7941836250&utm_term=paris_sportifs",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.bwin.fr/fr/sports?utm_source=fr_comparatif_digital&utm_medium=referral&utm_campaign=bwin_fr_reference_operateurs_261221&utm_content=profil_sportif_02&utm_id=BWFR_7941836250&utm_term=paris_sportifs",
+      "finalHostname": "www.bwin.fr",
+      "tls": [
+        {
+          "hostname": "www.bwin.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.bwin.fr",
+          "issuer": "DigiCert Inc",
+          "validFrom": "Jan  9 00:00:00 2026 GMT",
+          "validTo": "Feb  9 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=utf-8",
+      "contentLength": 126366,
+      "pageTitle": "bwin",
+      "visibleTextLength": 4,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "bwin.fr",
+      "flags": [
+        "JS_RENDERED_CONTENT",
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "bwin",
+      "published": true,
+      "pages": [
+        "/",
+        "/operateurs/bwin/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "MANUAL REVIEW REQUIRED",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://www.winamax.fr/paris-sportifs",
+      "requestDate": "2026-12-21T09:13:59.571Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://www.winamax.fr/paris-sportifs",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.winamax.fr/paris-sportifs",
+      "finalHostname": "www.winamax.fr",
+      "tls": [
+        {
+          "hostname": "www.winamax.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.winamax.fr",
+          "issuer": "Amazon",
+          "validFrom": "Nov  1 07:36:24 2026 GMT",
+          "validTo": "May 18 08:36:24 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=utf-8",
+      "contentLength": 31263,
+      "pageTitle": "Paris sportifs | Winamax paris sportifs | Paris en ligne",
+      "visibleTextLength": 1992,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "winamax.fr",
+      "flags": [
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "winamax",
+      "published": true,
+      "pages": [],
+      "rels": [],
+      "automatedStatus": "MANUAL REVIEW REQUIRED",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://www.winamax.fr/paris-sportifs?utm_source=fr_annuaire_sport&utm_medium=referral&utm_campaign=winamax_fr_guide_plateformes_261221&utm_content=fiche_editoriale_03&utm_id=WMFR_3617582940&utm_term=paris_sportifs",
+      "requestDate": "2026-12-21T09:14:00.538Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://www.winamax.fr/paris-sportifs?utm_source=fr_annuaire_sport&utm_medium=referral&utm_campaign=winamax_fr_guide_plateformes_261221&utm_content=fiche_editoriale_03&utm_id=WMFR_3617582940&utm_term=paris_sportifs",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.winamax.fr/paris-sportifs?utm_source=fr_annuaire_sport&utm_medium=referral&utm_campaign=winamax_fr_guide_plateformes_261221&utm_content=fiche_editoriale_03&utm_id=WMFR_3617582940&utm_term=paris_sportifs",
+      "finalHostname": "www.winamax.fr",
+      "tls": [
+        {
+          "hostname": "www.winamax.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.winamax.fr",
+          "issuer": "Amazon",
+          "validFrom": "Nov  1 07:36:24 2026 GMT",
+          "validTo": "May 18 08:36:24 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=utf-8",
+      "contentLength": 31263,
+      "pageTitle": "Paris sportifs | Winamax paris sportifs | Paris en ligne",
+      "visibleTextLength": 1992,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "winamax.fr",
+      "flags": [
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "winamax",
+      "published": true,
+      "pages": [
+        "/",
+        "/operateurs/winamax/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "MANUAL REVIEW REQUIRED",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://www.betclic.fr/termsandconditions",
+      "requestDate": "2026-12-21T09:14:04.755Z",
+      "httpStatus": 403,
+      "redirectChain": [
+        {
+          "url": "https://www.betclic.fr/termsandconditions",
+          "status": 403,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.betclic.fr/termsandconditions",
+      "finalHostname": "www.betclic.fr",
+      "tls": [
+        {
+          "hostname": "www.betclic.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.betclic.fr",
+          "issuer": "Corporation Service Company",
+          "validFrom": "Sep 17 00:00:00 2026 GMT",
+          "validTo": "Apr  3 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html",
+      "contentLength": 3537,
+      "pageTitle": "Betclic - Error 403 Forbidden",
+      "visibleTextLength": 109,
+      "responseAvailable": false,
+      "error": null,
+      "expectedDomain": "betclic.fr",
+      "flags": [
+        "HTTP_403",
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "betclic",
+      "published": true,
+      "pages": [
+        "/operateurs/betclic/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "FAIL",
+      "status": "FAIL",
+      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise."
+    },
+    {
+      "url": "https://help.bwin.fr/fr/general-information/legal-matters/general-terms-and-conditions",
+      "requestDate": "2026-12-21T09:14:07.108Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://help.bwin.fr/fr/general-information/legal-matters/general-terms-and-conditions",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://help.bwin.fr/fr/general-information/legal-matters/general-terms-and-conditions",
+      "finalHostname": "help.bwin.fr",
+      "tls": [
+        {
+          "hostname": "help.bwin.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.bwin.fr",
+          "issuer": "DigiCert Inc",
+          "validFrom": "Jan  9 00:00:00 2026 GMT",
+          "validTo": "Feb  9 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=utf-8",
+      "contentLength": 129161,
+      "pageTitle": "Aide - Informations Générales - RÈGLEMENT",
+      "visibleTextLength": 84686,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "bwin.fr",
+      "flags": [
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "bwin",
+      "published": true,
+      "pages": [
+        "/operateurs/bwin/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "MANUAL REVIEW REQUIRED",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://www.winamax.fr/conditions-generales",
+      "requestDate": "2026-12-21T09:14:09.511Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://www.winamax.fr/conditions-generales",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.winamax.fr/conditions-generales",
+      "finalHostname": "www.winamax.fr",
+      "tls": [
+        {
+          "hostname": "www.winamax.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.winamax.fr",
+          "issuer": "Amazon",
+          "validFrom": "Nov  1 07:36:24 2026 GMT",
+          "validTo": "May 18 08:36:24 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=UTF-8",
+      "contentLength": 56743,
+      "pageTitle": "Conditions générales d'utilisation : CGU - Winamax",
+      "visibleTextLength": 26436,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "winamax.fr",
+      "flags": [
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "winamax",
+      "published": true,
+      "pages": [
+        "/operateurs/winamax/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "MANUAL REVIEW REQUIRED",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://www.pmu.fr/sport/",
+      "requestDate": "2026-12-21T09:14:01.196Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://www.pmu.fr/sport/",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.pmu.fr/sport/",
+      "finalHostname": "www.pmu.fr",
+      "tls": [
+        {
+          "hostname": "www.pmu.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "www.pmutech.fr",
+          "issuer": "Amazon",
+          "validFrom": "Oct  8 00:00:00 2026 GMT",
+          "validTo": "Apr 23 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=utf-8",
+      "contentLength": 1723,
+      "pageTitle": null,
+      "visibleTextLength": 0,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "pmu.fr",
+      "flags": [
+        "JS_RENDERED_CONTENT",
+        "TEST_OUTSIDE_FRANCE"
+      ],
+      "category": "operator",
+      "operator": "pmu",
+      "published": false,
+      "pages": [],
+      "rels": [],
+      "automatedStatus": "MANUAL REVIEW REQUIRED",
+      "status": "FAIL",
+      "statusReason": "Vérification navigateur en échec le 2026-12-10."
+    },
+    {
+      "url": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees",
+      "requestDate": "2026-12-21T09:14:01.991Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.anj.fr/offre-de-jeu-et-marche/operateurs-agrees",
+      "finalHostname": "www.anj.fr",
+      "tls": [
+        {
+          "hostname": "www.anj.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.anj.fr",
+          "issuer": "Gandi SAS",
+          "validFrom": "Sep 18 00:00:00 2026 GMT",
+          "validTo": "Apr  4 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=utf-8",
+      "contentLength": 96861,
+      "pageTitle": "Opérateurs agréés | ANJ",
+      "visibleTextLength": 4227,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "anj.fr",
+      "flags": [],
+      "category": "reference",
+      "operator": null,
+      "published": true,
+      "pages": [
+        "/404/",
+        "/404.html",
+        "/_not-found/",
+        "/a-propos/",
+        "/conditions-utilisation/",
+        "/contact/",
+        "/",
+        "/jeu-responsable/",
+        "/mentions-legales/",
+        "/methodologie/",
+        "/operateurs/betclic/",
+        "/operateurs/bwin/",
+        "/operateurs/winamax/",
+        "/politique-de-confidentialite/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "PASS",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://www.joueurs-info-service.fr/",
+      "requestDate": "2026-12-21T09:14:02.905Z",
+      "httpStatus": 403,
+      "redirectChain": [
+        {
+          "url": "https://www.joueurs-info-service.fr/",
+          "status": 403,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.joueurs-info-service.fr/",
+      "finalHostname": "www.joueurs-info-service.fr",
+      "tls": [
+        {
+          "hostname": "www.joueurs-info-service.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "www.joueurs-info-service.fr",
+          "issuer": "Let's Encrypt",
+          "validFrom": "Nov 25 22:24:39 2026 GMT",
+          "validTo": "Feb 23 22:24:38 2027 GMT"
+        }
+      ],
+      "contentType": "text/plain; charset=utf-8",
+      "contentLength": 9,
+      "pageTitle": null,
+      "visibleTextLength": 9,
+      "responseAvailable": false,
+      "error": null,
+      "expectedDomain": "joueurs-info-service.fr",
+      "flags": [
+        "HTTP_403"
+      ],
+      "category": "reference",
+      "operator": null,
+      "published": true,
+      "pages": [
+        "/404/",
+        "/404.html",
+        "/_not-found/",
+        "/a-propos/",
+        "/conditions-utilisation/",
+        "/contact/",
+        "/",
+        "/jeu-responsable/",
+        "/mentions-legales/",
+        "/methodologie/",
+        "/operateurs/betclic/",
+        "/operateurs/bwin/",
+        "/operateurs/winamax/",
+        "/politique-de-confidentialite/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "FAIL",
+      "status": "FAIL",
+      "statusReason": "Page inaccessible au script ; vérification navigateur depuis la France requise."
+    },
+    {
+      "url": "https://interdictiondejeux.anj.fr/",
+      "requestDate": "2026-12-21T09:14:03.764Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://interdictiondejeux.anj.fr/",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://interdictiondejeux.anj.fr/",
+      "finalHostname": "interdictiondejeux.anj.fr",
+      "tls": [
+        {
+          "hostname": "interdictiondejeux.anj.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.anj.fr",
+          "issuer": "Gandi SAS",
+          "validFrom": "Sep 18 00:00:00 2026 GMT",
+          "validTo": "Apr  4 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=UTF-8",
+      "contentLength": 67399,
+      "pageTitle": "Autorité Nationale des Jeux",
+      "visibleTextLength": 3398,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "anj.fr",
+      "flags": [],
+      "category": "reference",
+      "operator": null,
+      "published": true,
+      "pages": [
+        "/404/",
+        "/404.html",
+        "/_not-found/",
+        "/a-propos/",
+        "/conditions-utilisation/",
+        "/contact/",
+        "/",
+        "/jeu-responsable/",
+        "/mentions-legales/",
+        "/methodologie/",
+        "/operateurs/betclic/",
+        "/operateurs/bwin/",
+        "/operateurs/winamax/",
+        "/politique-de-confidentialite/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "PASS",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-148_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Betclic.pdf",
+      "requestDate": "2026-12-21T09:14:05.401Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-148_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Betclic.pdf",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-148_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Betclic.pdf",
+      "finalHostname": "anj.fr",
+      "tls": [
+        {
+          "hostname": "anj.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.anj.fr",
+          "issuer": "Gandi SAS",
+          "validFrom": "Sep 18 00:00:00 2026 GMT",
+          "validTo": "Apr  4 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "application/pdf",
+      "contentLength": 1017048,
+      "pageTitle": null,
+      "visibleTextLength": 274730,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "anj.fr",
+      "flags": [],
+      "category": "reference",
+      "operator": null,
+      "published": true,
+      "pages": [
+        "/operateurs/betclic/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "PASS",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-146_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_BES.pdf",
+      "requestDate": "2026-12-21T09:14:07.815Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-146_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_BES.pdf",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://anj.fr/sites/default/files/2025-07/D%C3%A9cision%202025-146_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_BES.pdf",
+      "finalHostname": "anj.fr",
+      "tls": [
+        {
+          "hostname": "anj.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.anj.fr",
+          "issuer": "Gandi SAS",
+          "validFrom": "Sep 18 00:00:00 2026 GMT",
+          "validTo": "Apr  4 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "application/pdf",
+      "contentLength": 1140146,
+      "pageTitle": null,
+      "visibleTextLength": 307924,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "anj.fr",
+      "flags": [],
+      "category": "reference",
+      "operator": null,
+      "published": true,
+      "pages": [
+        "/operateurs/bwin/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "PASS",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://anj.fr/sites/default/files/2024-04/D%C3%A9cision%202024-107_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Winamax.pdf",
+      "requestDate": "2026-12-21T09:14:10.834Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://anj.fr/sites/default/files/2024-04/D%C3%A9cision%202024-107_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Winamax.pdf",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://anj.fr/sites/default/files/2024-04/D%C3%A9cision%202024-107_Renouvellement_Agr%C3%A9ment_ParisSportifsEnLigne_Winamax.pdf",
+      "finalHostname": "anj.fr",
+      "tls": [
+        {
+          "hostname": "anj.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.anj.fr",
+          "issuer": "Gandi SAS",
+          "validFrom": "Sep 18 00:00:00 2026 GMT",
+          "validTo": "Apr  4 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "application/pdf",
+      "contentLength": 391890,
+      "pageTitle": null,
+      "visibleTextLength": 108148,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "anj.fr",
+      "flags": [],
+      "category": "reference",
+      "operator": null,
+      "published": true,
+      "pages": [
+        "/operateurs/winamax/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "PASS",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    },
+    {
+      "url": "https://www.cnil.fr/",
+      "requestDate": "2026-12-21T09:14:11.761Z",
+      "httpStatus": 200,
+      "redirectChain": [
+        {
+          "url": "https://www.cnil.fr/",
+          "status": 301,
+          "location": "https://www.cnil.fr/fr"
+        },
+        {
+          "url": "https://www.cnil.fr/fr",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "finalUrl": "https://www.cnil.fr/fr",
+      "finalHostname": "www.cnil.fr",
+      "tls": [
+        {
+          "hostname": "www.cnil.fr",
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "cnil.fr",
+          "issuer": "Sectigo (Europe) SL",
+          "validFrom": "Oct 22 00:00:00 2026 GMT",
+          "validTo": "May  8 23:59:59 2027 GMT"
+        }
+      ],
+      "contentType": "text/html; charset=UTF-8",
+      "contentLength": 85378,
+      "pageTitle": "Particulier | CNIL",
+      "visibleTextLength": 5255,
+      "responseAvailable": true,
+      "error": null,
+      "expectedDomain": "cnil.fr",
+      "flags": [],
+      "category": "reference",
+      "operator": null,
+      "published": true,
+      "pages": [
+        "/politique-de-confidentialite/"
+      ],
+      "rels": [
+        "noopener noreferrer"
+      ],
+      "automatedStatus": "PASS",
+      "status": "MANUAL REVIEW REQUIRED",
+      "statusReason": "Aucune vérification navigateur PASS récente depuis la France pour cette URL."
+    }
+  ]
+}

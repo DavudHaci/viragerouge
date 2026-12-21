@@ -1,0 +1,13 @@
+{
+  "$comment": "Contrôles effectués par une personne, dans un navigateur, pour les pages autres que la page d'accueil des opérateurs (celle-ci se consigne dans browserChecks, src/data/operators.json). Un PASS ne compte que s'il a été fait depuis la France (testCountry = FR), il y a 30 jours au plus, avec une capture d'écran présente dans audit/evidence/. Ne jamais consigner un contrôle qui n'a pas eu lieu.",
+  "$example": {
+    "date": "AAAA-MM-JJ",
+    "url": "URL exacte publiée sur le site",
+    "testCountry": "FR",
+    "finalUrl": "URL affichée une fois la page chargée",
+    "observation": "Ce qui était visible, appareil utilisé",
+    "result": "PASS",
+    "evidence": "audit/evidence/nom-de-la-capture.png"
+  },
+  "checks": []
+}
